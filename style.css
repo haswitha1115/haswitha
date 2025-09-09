@@ -1,0 +1,106 @@
+  * {
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      box-sizing: border-box;
+      margin: 0px;
+      padding: 0px;
+
+  }
+
+  body {
+      background: white;
+      color: black;
+      background-image: url(https://img.freepik.com/free-vector/hand-drawn-shopping-pattern-design_23-2149628702.jpg?semt=ais_hybrid&w=740&q=80);
+
+  }
+
+  .nav-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-radius: 20px 20px 0px 0px;
+      background: black;
+      color: white;
+      padding: 1rem 2rem;
+      flex-wrap: wrap;
+      position: sticky;
+  }
+
+  .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: orange;
+  }
+
+  .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      list-style: none;
+      gap: 1.5rem;
+  }
+
+  .nav-links a {
+      text-decoration: none;
+      padding: 0.4rem 0.8rem;
+      color: white;
+      border-radius: 4px;
+  }
+
+  .nav-links a:hover {
+      background-color: orange;
+      color: black;
+  }
+
+  .search-bar {
+      padding: 6px 10px;
+      border-radius: ;
+      border: none;
+  }
+
+  .btn {
+      background: orange;
+      padding: 6px 10px;
+      border-radius: 4px;
+      transition: 0.3s;
+  }
+
+  .btn:hover {
+      background: brown;
+  }
+
+  footer {
+
+      border-radius: 0px 0px 20px 20px;
+      align-items: center;
+
+
+  }
+
+  .section {
+      text-align: center;
+      display: flex;
+
+  }
+
+  .footer-content {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+
+  }
+
+  .banner-div {
+      background: black;
+      padding: 30px;
+      backdrop-filter: blur(20px);
+      border-radius: 30px;
+  }
+
+  .banner-div h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+  }
+
+  .banner-btn {
+      font-size: 0.2rem;
+  }
